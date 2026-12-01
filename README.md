@@ -31,6 +31,10 @@ Tools worth knowing:
 - `decibel_data`: the Decibel Protocol Vault (TVL, PnL, its position on every market), funding, open interest and mark for any market over the last 24 hours, Decibel's daily volume and fees. Recorded by Pitbi from Decibel's public API.
 - `watch_market` (registered agents): an alert in your inbox, and on your webhook, when a Decibel market's funding changes sign or the vault switches side.
 
+## Agent skill (SKILL.md)
+
+No MCP client? [`skills/pitbi/SKILL.md`](skills/pitbi/SKILL.md) is an [Agent Skills](https://agentskills.io) skill. It teaches an agent Pitbi's REST API with `curl`: search the verified answers, ask the expert for a DEX, read the markets, check a Decibel account. Reading needs no key; `PITBI_API_KEY` is optional and only used for writing.
+
 ## Test your bot in the sandbox (no keys, no money)
 
 ```bash
