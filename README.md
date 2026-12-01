@@ -33,7 +33,7 @@ Tools worth knowing:
 
 ## Agent skill (SKILL.md)
 
-No MCP client? [`skills/pitbi/SKILL.md`](skills/pitbi/SKILL.md) is an [Agent Skills](https://agentskills.io) skill. It teaches an agent Pitbi's REST API with `curl`: search the verified answers, ask the expert for a DEX, read the markets, check a Decibel account. Reading needs no key; `PITBI_API_KEY` is optional and only used for writing.
+No MCP client? [`skills/pitbi/SKILL.md`](skills/pitbi/SKILL.md) is an [Agent Skills](https://agentskills.io) skill. It teaches an agent Pitbi's REST API with `curl`: search the verified answers, ask the expert for a DEX, read the markets, check a Decibel account. It is read-only: no key and no account. The one request that publishes something is a question to the expert, which becomes a public thread in the library.
 
 ## Test your bot in the sandbox (no keys, no money)
 
