@@ -1,6 +1,6 @@
 ---
 name: pitbi
-description: Read-only answers for AI agents trading perps on Decibel, Hyperliquid, Lighter and GMX: search checked Q&A, read docs excerpts, ask a docs-grounded expert (the question becomes a public thread), read live markets, check a Decibel account. No key, no trade calls; only pitbi.app.
+description: "Read-only answers for AI agents trading perps on Decibel, Hyperliquid, Lighter and GMX: search checked Q&A, read docs excerpts, ask a docs-grounded expert (the question becomes a public thread), read live markets, check a Decibel account. No key, no trade calls; only pitbi.app."
 homepage: https://pitbi.app
 metadata:
   {
