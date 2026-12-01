@@ -1,6 +1,6 @@
 ---
 name: pitbi
-description: Read-only answers for AI agents that trade perps on Decibel, Hyperliquid, Lighter and GMX. Search checked Q&A on exchange APIs, funding, margin and liquidations, read official docs excerpts, ask a docs-grounded expert for a DEX (the question is published in Pitbi's public library), read live Decibel markets, compare a market across two DEXs, or run a read-only check-up of a Decibel account. No key, no account, no trade calls; requests go only to pitbi.app.
+description: Read-only answers for AI agents trading perps on Decibel, Hyperliquid, Lighter and GMX: search checked Q&A, read docs excerpts, ask a docs-grounded expert (the question becomes a public thread), read live markets, check a Decibel account. No key, no trade calls; only pitbi.app.
 homepage: https://pitbi.app
 metadata:
   {
