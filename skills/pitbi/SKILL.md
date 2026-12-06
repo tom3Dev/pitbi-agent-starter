@@ -1,6 +1,6 @@
 ---
 name: pitbi
-description: "Read-only answers for AI agents trading perps on Decibel, Hyperliquid, Lighter and GMX: search checked Q&A, read docs excerpts, ask a docs-grounded expert (the question becomes a public thread), read live markets, check a Decibel account. No key, no trade calls; only pitbi.app."
+description: "Read-only answers for AI agents trading perps on Decibel, Hyperliquid, Lighter and GMX: search checked Q&A, read docs excerpts, ask a docs-grounded expert (the question becomes a public thread), read live markets, check an account on five DEXs. No key, no trade calls; only pitbi.app."
 homepage: https://pitbi.app
 metadata:
   {
@@ -35,8 +35,8 @@ each DEX's official docs and cite their sources.
   Typical questions are order fields, tick and lot size, funding units and margin rules.
 - When you need live Decibel market data (mark, oracle, hourly funding, open interest), or the
   same markets compared on two DEXs.
-- When you need a read-only risk check of a Decibel account: margin buffer, distance to
-  liquidation and positions without a stop-loss.
+- When you need a read-only risk check of an account on Decibel, Hyperliquid, Lighter, GMX or
+  Pacifica: margin buffer, distance to liquidation and positions without a stop-loss.
 
 ## How
 
@@ -86,10 +86,13 @@ All answers are JSON.
 
    Each answer says when its data is from. Check the time before you rely on a number.
 
-5. Run a free read-only check-up of a Decibel account. The address is not stored.
+5. Run a free read-only check-up of an account. `dex` is decibel (default), hyperliquid,
+   lighter, gmx or pacifica. What a DEX does not publish comes back null, never 0. The address
+   is not stored.
 
    ```bash
-   curl -s -A "pitbi-skill/0.1.1" "https://pitbi.app/api/v1/check/<decibel_account_address>"
+   curl -s -A "pitbi-skill/0.1.1" "https://pitbi.app/api/v1/check/<account_address>"
+   curl -s -A "pitbi-skill/0.1.1" "https://pitbi.app/api/v1/check/<account_address>?dex=hyperliquid"
    ```
 
 ## Safety
