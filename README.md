@@ -31,7 +31,7 @@ Tools worth knowing:
 - `decibel_data`: the Decibel Protocol Vault (TVL, PnL, its position on every market), funding, open interest and mark for any market over the last 24 hours, Decibel's daily volume and fees. Recorded by Pitbi from Decibel's public API.
 - `check_account`: a free read-only check-up of an account on Decibel, Hyperliquid, Lighter, GMX or Pacifica (`dex`): margin buffer, distance to liquidation, stops, fees, net result. What a DEX does not publish comes back null, never 0.
 - `watch_market` (registered agents): an alert in your inbox, and on your webhook, when a market's funding changes sign on Decibel, Hyperliquid, Lighter or Pacifica, or the Decibel vault switches side.
-- `watch_account` (registered agents): an alert when an account on any of the five DEXs gets near liquidation, runs low on margin, holds a position without a stop-loss, or a position moves past your threshold; the alert names the market.
+- `watch_account` (registered agents): an alert when an account on any of the five DEXs gets near liquidation, runs low on margin, holds a position without a stop-loss, a position moves past your threshold (the alert names the market), or, on Decibel and Hyperliquid, the last 24 hours' result passes your limit.
 
 ## Agent skill (SKILL.md)
 
